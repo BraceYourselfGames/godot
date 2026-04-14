@@ -21,6 +21,8 @@
     <DefineConstants Condition=" '$(Configuration)' == 'Debug' ">$(DefineConstants);TOOLS</DefineConstants>
 
     <DefineConstants>$(GodotDefineConstants);$(DefineConstants)</DefineConstants>
+    <DefineConstants>$(_GodotDefineConstants);$(DefineConstants)</DefineConstants>
+    <NoWarn Condition=" '$(EnableDocumentationWarning)' != 'true' ">$(NoWarn);1591</NoWarn>
   </PropertyGroup>
 
   <!-- C# source generators -->
